@@ -14,7 +14,7 @@ main:
     image: ./assets/img/teaser_ascs_zkp.png
     conference: Improved the scalability and security of existing proof systems for private on-chain group membership attestation, as needed by the <a href="https://sid030sid.github.io/projects/#decentralized-governance">decentralized governance system</a> of the Automotive Solution Center for Simulation (<strong>ASCS</strong>), February 2026.
     notes: Research project
-    topics: ["decentralized systems", "research", "security and privacy"]
+    topics: ["decentralized systems", "digital identity", "research", "security and privacy"]
 
   - title: "Decentralized Governance"
     authors: <strong>Sid Lamichhane</strong>, Baki Berkay, Hamidov Siyovush
@@ -23,7 +23,7 @@ main:
     image: ./assets/img/teaser_ascs_envited_x.jpg
     conference: Research and development of a decentralized governance system with a chain of trust and self-sovereign identities for <a href="https://github.com/ASCS-eV/envited-x-data-space">ENVITED-X</a>, the digital data marketplace of the Automotive Solution Center for Simulation (<strong>ASCS</strong>), February 2026.
     notes: Research project
-    topics: ["decentralized systems", "software"]
+    topics: ["decentralized systems", "digital identity", "software"]
 
   - title: "TrustCV"
     authors: <strong>Sid Lamichhane</strong>
@@ -33,7 +33,7 @@ main:
     image: ./assets/img/teaser_trustcv.png
     notes: Research project
     page: https://resume-app.trace4eu.eu/
-    topics: ["decentralized systems", "software"]
+    topics: ["decentralized systems", "digital identity", "software"]
 
   - title: "Verifiable Credential Issuance and Verification Services"
     authors: <strong>Sid Lamichhane</strong>, Pablo Cosio Molleda
@@ -42,7 +42,7 @@ main:
     image: ./assets/img/teaser_oid4vc.jpg
     notes: Coding project
     code: https://github.com/trace4eu/vc-and-digital-twin
-    topics: ["software", "security and privacy"]
+    topics: ["digital identity", "software", "security and privacy"]
 
   - title: "Self-sovereign EcoLens"
     authors: <strong>Sid Lamichhane</strong>
@@ -65,7 +65,7 @@ main:
     image: ./assets/img/teaser_did_ipfs.jpg
     notes: Research project
     page: https://devpost.com/software/did-ipfs
-    topics: ["decentralized systems"]
+    topics: ["decentralized systems", "digital identity"]
 
   - title: "Academic Issuer"
     authors: <strong>Sid Lamichhane</strong>
@@ -75,7 +75,7 @@ main:
     image: ./assets/img/teaser_academic_issuer.jpg
     notes: Research project
     page: https://academic-issuer.trace4eu.eu/issue
-    topics: ["decentralized systems", "software"]
+    topics: ["decentralized systems", "digital identity", "software"]
 
   - title: "SupplyTrust"
     authors: <strong>Sid Lamichhane</strong>
