@@ -1,4 +1,19 @@
 main:
+
+  #- title: "ShadowPath: Lookup-Private Credential Status Verification over Authenticated State"
+    #authors: Patrick Herbke, Wolf Rieder, Christian René Sechting, Huaning Yang, <strong>Sid Lamichhane</strong>, Philip Raschke, Axel Küpper
+    #conference_short: arXiv
+    #conference: 
+    #image: ./assets/img/teaser_shadowPath.jpg
+    #notes: Under revision
+
+  - title: "SovereignSteps: Securing Provider-Updatable Business Processes in Mobile Identity Wallets"
+    authors: Patrick Herbke, Wolf Rieder, <strong>Sid Lamichhane</strong>
+    conference_short: ACM SAC
+    conference: ACM Symposium On Applied Computing (<strong>SAC</strong>), Spring 2027.
+    #pdf:
+    image: ./assets/img/teaser_sovereignSteps.jpg
+    notes: Conference paper
   
   - title: "Verifiable Decentralized IPFS Cluster: Unlocking Trustworthy Data Permanency for Off-Chain Storage"
     authors: <strong>Sid Lamichhane</strong>, Patrick Herbke
