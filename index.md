@@ -4,8 +4,8 @@ layout: homepage
 
 ## About Me
 
-I have currently finished my Master’s program in Information Systems Management, specializing in Data Science and Engineering, at the Technical University of Berlin. Next, I aim to continue my path as a researcher. My enthusiasm for research stems from the excitement of tackling complex problems, exploring innovative ideas, and contributing to impactful solutions. 
-I deeply enjoy the process of reading, writing, and presenting research that has the potential to drive meaningful change.
+My lifelong goal is to analyze and mitigate the AI-driven erosion of digital trust. As a researcher, consultant, and software engineer, I pursue this by designing and evaluating secure, privacy-preserving distributed systems. Currently, I focus on decentralized credential systems for authenticated multi-agent delegation with proof of personhood as a root of trust. This work addresses the erosion of trust in online actors as human users and scope-bounded, human-backed agents become indistinguishable from rogue or malicious AI agents.
+
 
 [//]: <> (After completing my Master's, I aim to combine my expertise in AI with my research at the Service-centric Networking Lab to advance the evolving field of Trustworthy AI. In a world where AI plays an ever-growing role in shaping our lives, ensuring its trustworthiness is essential for safeguarding democratic values such as privacy, accountability, and the decentralization of power.)
 
