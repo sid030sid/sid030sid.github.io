@@ -8,7 +8,7 @@ main:
     #notes: Under revision
 
   - title: "SovereignSteps: Securing Provider-Updatable Business Processes in Mobile Identity Wallets"
-    authors: Patrick Herbke, Wolf Rieder, <strong>Sid Lamichhane</strong>
+    authors: Patrick Herbke, Wolf Rieder, <strong>Sid Lamichhane</strong>, Axel Küpper
     conference_short: ACM SAC
     conference: ACM Symposium On Applied Computing (<strong>SAC</strong>), Spring 2027.
     #pdf:
