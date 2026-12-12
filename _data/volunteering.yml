@@ -4,7 +4,17 @@ main:
   #  conference: Active member contributing to the "Identifiers & Discovery" working group, focusing on decentralized identity standards and solutions, 10/2024 - present.
   #  page: https://identity.foundation/working-groups/identifiers-discovery.html
 
-  - title: "Climbing Coach"
+  - title: "Inclusive Climbing Supporter"
+    authors: <strong>German Alpine Club, Berlin, DE</strong>
+    conference: Facilitating climbing meetups for individuals with disabilities, 01/2026 - present.
+    page: https://dav-berlin.de/inklusion/
+
+  - title: "Climbing Safety Instructor"
+    authors: <strong>German Alpine Club, Berlin, DE</strong>
+    conference: Conducting bi-weekly courses to teach required climbing belay techniques and safety protocols, 01/2026 - present.
+    page: https://dav-berlin.de/kurse-und-veranstaltungen/
+
+  - title: "Youth Climbing Coach"
     authors: <strong>German Alpine Club, Berlin, DE</strong>
     conference: Planing and conducting weekly training sessions for teenage competition climbers, 10/2023 - present.
     page: https://dav-berlin.de/jdav-jugendgruppen/
