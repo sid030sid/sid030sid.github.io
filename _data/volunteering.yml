@@ -5,48 +5,57 @@ main:
   #  page: https://identity.foundation/working-groups/identifiers-discovery.html
 
   - title: "Inclusive Climbing Supporter"
+    homePagePosition: NA
     authors: <strong>German Alpine Club, Berlin, DE</strong>
     conference: Facilitating climbing meetups for individuals with disabilities, 01/2026 - present.
     page: https://dav-berlin.de/inklusion/
 
   - title: "Climbing Safety Instructor"
+    homePagePosition: NA
     authors: <strong>German Alpine Club, Berlin, DE</strong>
     conference: Conducting bi-weekly courses to teach required climbing belay techniques and safety protocols, 01/2026 - present.
     page: https://dav-berlin.de/kurse-und-veranstaltungen/
 
   - title: "Youth Climbing Coach"
+    homePagePosition: 1
     authors: <strong>German Alpine Club, Berlin, DE</strong>
     conference: Planing and conducting weekly training sessions for teenage competition climbers, 10/2023 - present.
     page: https://dav-berlin.de/jdav-jugendgruppen/
 
   - title: "Project Manager"
+    homePagePosition: 2
     authors: <strong>Zero Emissions Group (EPFL), Lausanne, CH </strong>
     conference: Strategy, management, and web development for the EcoLens project, 10/2022 - present.
     page: https://zeroemission.group/ecolens/
   
   - title: "Design Thinking Coach"
+    homePagePosition: 3
     authors: <strong>Zukunftskongress, Berlin, DE</strong>
     pdf: ./assets/img/certificates/design_thinking_certificate.pdf
     conference: Facilitated Design Thinking workshops for students and professors of TU Berlin, fostering innovative solutions for the institution's future, November 2021.
 
   - title: "Volunteer"
+    homePagePosition: NA
     anchor: "volunteer-buddy-program"
     authors: <strong>Buddy Program, Berlin, DE</strong>
     conference: Provided guidance and support to international students at TU Berlin, fostering integration and community, 10/2018 - 09/2022.
     page: https://www.tu.berlin/en/international/students-1/internationalizationhome/buddy-program
   
   - title: "Lecturer"
+    homePagePosition: NA
     authors: <strong>VHS Bhaktapur, Bhaktapur, NP</strong>
     conference: Created and delivered an engaging lecture series titled "Living and Studying in Germany," tailored for local students, 06/2017 - 07/2017.
     page: https://www.vhsbhaktapur.org/
 
   - title: "Volunteer"
+    homePagePosition: NA
     anchor: "volunteer-haus-leo"
     authors: <strong>Haus Leo, Berliner Stadtmission, Berlin, DE</strong>
     conference: Mentored children of refugees and supported them with academic tasks, contributing to their educational and personal growth, 02/2017 - 03/2017.
     page: https://www.berliner-stadtmission.de/angebote/flucht-migration-und-integration#haus-leo-gemeinschaftsunterkunft-fuer-gefluechtete
 
   - title: "Volunteer"
+    homePagePosition: NA
     anchor: "volunteer-bahnhofsmission-am-hauptbahnhof"
     authors: <strong>Bahnhofsmission am Hauptbahnhof, Berlin, DE</strong>
     conference: Assisted and advised homeless individuals, providing support and resources during their time of need, 01/2017 - 03/2017.

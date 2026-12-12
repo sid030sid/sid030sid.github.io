@@ -3,7 +3,18 @@
 <div class="publications">
 <ol class="bibliography">
 
-{% for link in site.data.publications.main limit:3 %}
+{% assign featured_1 = site.data.publications.main | where: "homePagePosition", 1 %}
+{% assign featured_2 = site.data.publications.main | where: "homePagePosition", 2 %}
+{% assign featured_3 = site.data.publications.main | where: "homePagePosition", 3 %}
+{% for position in (1..3) %}
+{% if position == 1 %}
+{% assign link = featured_1 | first %}
+{% elsif position == 2 %}
+{% assign link = featured_2 | first %}
+{% else %}
+{% assign link = featured_3 | first %}
+{% endif %}
+{% if link %}
 {% assign item_anchor = link.anchor | default: link.title | slugify %}
 
 <li id="{{ item_anchor }}">
@@ -46,12 +57,14 @@
 </li>
 <br>
 
+{% endif %}
 {% endfor %}
 
 </ol>
 </div>
 
-{% if site.data.publications.main.size > 3 %}
+{% assign featured_count = featured_1.size | plus: featured_2.size | plus: featured_3.size %}
+{% if site.data.publications.main.size > featured_count %}
 <div style="text-align: right; margin-top: 10px;">
   <a href="{{ '/publications/' | relative_url }}" style="background-color: transparent; border: none; padding: 0; font-size: 14px; color: #0969da; text-decoration: none; cursor: pointer;">View all publications →</a>
 </div>

@@ -7,7 +7,8 @@ main:
     #conference: Designed, Implemnted, and Evalauted a no-code preprocessing pipeline for text, tables, and images to increase model performance in task creators in Deceentralized Colllaborative (<strong>DISCO</strong>) the scalability and security of existing proof systems for private on-chain group membership attestation, as needed by the <a href="https://sid030sid.github.io/projects/#decentralized-governance">decentralized governance system</a> of the Automotive Solution Center for Simulation (<strong>ASCS</strong>), February 2026.
     #notes: Coding project
     #topics: ["data and ai", "software"]
-  - title: "Private Group Membership Attestation"
+  - title: "ZKP-based Private Group Membership Attestation"
+    homePagePosition: 1
     authors: <strong>Sid Lamichhane</strong>
     conference_short: ASCS
     code: https://github.com/ASCS-eV/circom-ecdsa
@@ -17,6 +18,7 @@ main:
     topics: ["decentralized systems", "digital identity", "research", "security and privacy"]
 
   - title: "Decentralized Governance"
+    homePagePosition: NA
     authors: <strong>Sid Lamichhane</strong>, Baki Berkay, Hamidov Siyovush
     conference_short: ASCS
     code: https://github.com/ASCS-eV/on-chain-ssi
@@ -26,6 +28,7 @@ main:
     topics: ["decentralized systems", "digital identity", "software"]
 
   - title: "TrustCV"
+    homePagePosition: NA
     authors: <strong>Sid Lamichhane</strong>
     conference_short: Trace4EU / EBSI
     conference: As part of the <a href="https://trace4eu.eu/">Trace4EU</a> research project, I co-designed and implemented TrustCV, a decentralized application platform that enables applicants to share trustworthy CVs by leveraging verifiability through the Self-Sovereign Identity paradigm and the European Blockchain Services Infrastructure (<strong>EBSI</strong>), Spring 2025.
@@ -36,6 +39,7 @@ main:
     topics: ["decentralized systems", "digital identity", "software"]
 
   - title: "Verifiable Credential Issuance and Verification Services"
+    homePagePosition: 2
     authors: <strong>Sid Lamichhane</strong>, Pablo Cosio Molleda
     conference_short: Trace4EU
     conference: As part of the <a href="https://trace4eu.eu/">Trace4EU</a> research project, I contributed to the implementation of bootstrapable services for the secure issuance and verification of Verifiable Credentials following <a href="https://openid.net/sg/openid4vc/">OID4VC protocols</a>, Winter 2024.
@@ -45,6 +49,7 @@ main:
     topics: ["digital identity", "software", "security and privacy"]
 
   - title: "Self-sovereign EcoLens"
+    homePagePosition: NA
     authors: <strong>Sid Lamichhane</strong>
     conference_short: LauzHack / EcoLens
     conference: Self-sovereign EcoLens is a decentralized information system that enables the issuance and redemption of Ecopoints as rewards for sustainable eating habits, without relying on centralized servers. The system was developed as a contribution to the <strong>LauzHack</strong> hackathon and the <a href="https://zeroemission.group/ecolens/">EcoLens</a> project, December 2024.
@@ -56,6 +61,7 @@ main:
     topics: ["decentralized systems", "software"]
 
   - title: "did:ipfs"
+    homePagePosition: NA
     authors: <strong>Sid Lamichhane</strong>
     conference_short: DIF
     conference: Self-initiated research project during the Decentralized Identity Foundation (<strong>DIF</strong>) Hackathon, focused on creating a DID method for to enhance the identification of files in IPFS, October 2024.
@@ -68,6 +74,7 @@ main:
     topics: ["decentralized systems", "digital identity"]
 
   - title: "Academic Issuer"
+    homePagePosition: NA
     authors: <strong>Sid Lamichhane</strong>
     conference_short: Trace4EU / EBSI
     conference: As part of the <a href="https://trace4eu.eu/">Trace4EU</a> research project, I designed and implemented the first version of a web app that enables academic institutions to issue digital credentials (such as diplomas, language certificates, and student ID cards) in line with W3C standards for Verifiable Credentials, the OpenID for Verifiable Credential Issuance protocol, and Decentralized Identifiers, within the framework of the European Blockchain Services Infrastructure (<strong>EBSI</strong>), Autumn 2024.
@@ -78,6 +85,7 @@ main:
     topics: ["decentralized systems", "digital identity", "software"]
 
   - title: "SupplyTrust"
+    homePagePosition: NA
     authors: <strong>Sid Lamichhane</strong>
     conference_short: DIF
     conference: SupplyTrust is a decentralized supply chain data management system designed to enhance transparency, traceability, and trust, developed as a contribution to the Decentralized Identity Foundation (<strong>DIF</strong>) hackathon, October 2024.
@@ -89,6 +97,7 @@ main:
     topics: ["decentralized systems", "software"]
 
   - title: "Fake News in Digital Markets"
+    homePagePosition: NA
     authors: <strong>Sid Lamichhane</strong>, Nancy Wünderlich
     conference_short: TUB
     conference: Research project conducted at the Digital Markets Lab of TU Berlin (<strong>TUB</strong>), exploring the impact of fake news in digital markets (e.g., VLOPs) regarding dark patterns, network effects, and EU-regulations, Summer 2024.
@@ -98,6 +107,7 @@ main:
     topics: ["research", "business"]
 
   - title: "Tokenization of Investment Club Shares"
+    homePagePosition: NA
     authors: <strong>Sid Lamichhane</strong>
     conference_short: Invero AG
     conference: Consulting and coding project during internship at <strong>Invero AG</strong> (URI, CH) centered on building a decentralized platform for tokenizing and trading investment club shares in compliance with Swiss regulations, Summer 2023.
@@ -108,6 +118,7 @@ main:
     topics: ["decentralized systems", "software", "business"]
 
   - title: "DYNAMIC - Clustering Data Derived from Clinical Decision Support System"
+    homePagePosition: NA
     authors: <strong>Sid Lamichhane</strong>, Mary-Anne Hartley, Martin Jaggi, Alexandra Kulinkina, Zsofia Hesketh
     conference_short: EPFL
     conference: Research project at the Intelligent Global Health Lab of École Polytechnique Fédérale de Lausanne (<strong>EPFL</strong>), focusing on clustering data from real-world clinical decision support systems for syndromic surveillance, Spring 2023.
@@ -118,6 +129,7 @@ main:
     topics: ["data and ai", "data science", "software" ]
 
   - title: "Deep Learning for Edge-AI Respiratory Disorder Monitoring"
+    homePagePosition: 3
     authors: "<strong>Sid Lamichhane</strong>, Simon Aquarone, Zhengru (James) Fang , Lara Orlandic"
     conference_short: EPFL
     conference: Research project at the Embedded Systems Lab of École Polytechnique Fédérale de Lausanne (<strong>EPFL</strong>), focusing on the development of lightweight CNN-based architectures for real-time cough detection on edge devices that classify audio and inertial measurement unit signals with high accuracy under memory constraints (<16,000 parameters), Winter 2022.
@@ -128,6 +140,7 @@ main:
     topics: ["data and ai", "data science"]
 
   - title: "NLP: Machine Translation"
+    homePagePosition: NA
     authors: <strong>Sid Lamichhane</strong>
     conference_short: TUB
     conference: Coding project for the Natural Language Processing course at TU Berlin (<strong>TUB</strong>), implementing and optimizing a machine translation system, Summer 2022.
@@ -137,6 +150,7 @@ main:
     topics: ["data and ai", "data science"]
 
   - title: "NLP: Text Classification and Textual Similarity"
+    homePagePosition: NA
     authors: <strong>Sid Lamichhane</strong>
     conference_short: TUB
     conference: Coding project for the Natural Language Processing course at TU Berlin (<strong>TUB</strong>), focusing on text classification and measuring textual similarity, Summer 2022.

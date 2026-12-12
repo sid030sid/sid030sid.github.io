@@ -1,51 +1,61 @@
 main:
   - title: "Inter- and Transdisciplinary Research and Collaboration"
+    homePagePosition: 1
     conference: Summer school of TdLab at ETH Zürich teaching methods for inter- and transdisciplinary research and collaboration, August 2026.
     pdf: ./assets/img/certificates/itd-certificate.pdf
     page: https://csts.ethz.ch/teaching/summer-school/summer-school-2026.html
 
   - title: "Data Science and Engineering Certificate"
+    homePagePosition: 2
     conference: Awarded to students who focus their Master's on Data Science and Engineering, January 2026.
     pdf: ./assets/img/certificates/data-science-and-engineering-certificate.pdf
     page: https://www.tu.berlin/en/dima/analytics/data-science-and-engineering-track
     
   - title: "Good scientific practice in doctoral studies"
+    homePagePosition: 3
     conference: Crash course on good practices for PhD students, May 2024.
     pdf: ./assets/img/certificates/scientific_practice_certificate.pdf
     page: https://programm.zewk.tu-berlin.de/en/events/018ef0a0-38d8-7146-aa9c-6fe1be2a368d?scopeFilter%5Bpublicly_visible%5D=true&scopeFilter%5Bhidden_in_lists%5D=false&scopeFilter%5Bended%5D=false
     
   - title: "zkML Bootcamp"
+    homePagePosition: NA
     conference:  6-week educational program on Machine Learning with Zero-Knowledge Proofs, March 2024.
     pdf: https://opensea.io/assets/matic/0xdBf2138593aeC61d55d86E80b8ed86D7b9ba51F5/10976
     page: https://www.encode.club/zkml-bootcamp
 
   - title: "Deutschlandstipendium"
+    homePagePosition: NA
     conference: Scholarship for academic excellence and extra curricular commitment, 2023 - 2025.
     pdf: ./assets/files/dstip-certificates.pdf
     page: https://www.deutschlandstipendium.de/deutschlandstipendium/de/services/english/english_node.html
     notes: Scholarship award
 
   - title: "Solidity Bootcamp"
+    homePagePosition: NA
     conference: 8-week educational program on Solidity programming for smart contracts on Ethereum, June 2022.
     pdf: https://opensea.io/assets/matic/0xdBf2138593aeC61d55d86E80b8ed86D7b9ba51F5/12182
     page: https://www.encode.club/solidity-bootcamps
 
   - title: "Design Thinking"
+    homePagePosition: NA
     conference: Crash course on Design Thinking and how to enable your team to apply it, October 2021.
     pdf: ./assets/img/certificates/design_thinking_certificate.pdf
     page: https://www.interaction-design.org/literature/topics/design-thinking?srsltid=AfmBOorsuMVu2sfnts1qh3zRYgRTB0ZuaQvi16pKYwXRnDid-xUnpbD2
 
   - title: "NoSQL Data Modeling"
+    homePagePosition: NA
     conference: Online course on NoSQL data modeling, covering key concepts and techniques for designing efficient and scalable NoSQL databases, October 2021.
     pdf: ./assets/img/certificates/mongodb-data-modeling-certificate.pdf
     page: https://learn.mongodb.com/learning-paths/data-modeling-for-mongodb
   
   - title: "MongoDB Performance"
+    homePagePosition: NA
     conference: Online course on MongoDB performance, covering best practices and techniques for optimizing the performance of MongoDB databases, October 2021.
     pdf: ./assets/img/certificates/mongodb-performance-certificate.pdf
     page: https://learn.mongodb.com/courses/ilt-mdb200-mongodb-optimization-and-performance
 
   - title: "MongoDB Security"
+    homePagePosition: NA
     conference: Online course on MongoDB security, covering best practices and techniques for securing MongoDB databases, October 2021.
     pdf: ./assets/img/certificates/mongodb-security-certificate.pdf
     page: https://learn.mongodb.com/courses/mongodb-atlas-security

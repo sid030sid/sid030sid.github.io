@@ -8,6 +8,7 @@ main:
     #notes: Under revision
 
   - title: "SovereignSteps: Securing Provider-Updatable Business Processes in Mobile Identity Wallets"
+    homePagePosition: 1
     authors: Patrick Herbke, Wolf Rieder, <strong>Sid Lamichhane</strong>, Axel Küpper
     conference_short: ACM SAC
     conference: ACM Symposium On Applied Computing (<strong>SAC</strong>), Spring 2027.
@@ -16,6 +17,7 @@ main:
     notes: Conference paper
   
   - title: "Verifiable Decentralized IPFS Cluster: Unlocking Trustworthy Data Permanency for Off-Chain Storage"
+    homePagePosition: 2
     authors: <strong>Sid Lamichhane</strong>, Patrick Herbke
     conference_short: BRAINS
     conference: Conference on Blockchain Research & Applications for Innovative Networks and Services (<strong>BRAINS</strong>), Fall 2024.
@@ -26,6 +28,7 @@ main:
     notes: Conference paper
 
   - title: "Lifecycle Management of Resumés with Decentralized Identifiers and Verifiable Credentials"
+    homePagePosition: NA
     authors: Patrick Herbke, Anish Sapkota, <strong>Sid Lamichhane</strong>
     conference_short: BRAINS
     conference: Conference on Blockchain Research & Applications for Innovative Networks and Services (<strong>BRAINS</strong>), Fall 2024.
@@ -37,6 +40,7 @@ main:
     image: ./assets/img/teaser_resume_demo.png
 
   - title: "DIDChain: Advancing Supply Chain Data Management with Decentralized Identifiers and Blockchain"
+    homePagePosition: 3
     authors: Patrick Herbke, <strong>Sid Lamichhane</strong>, Kaustabh Barman, Sanjeet Raj Pandey, Axel Küpper, Andreas Abraham, Markus Sabadello
     conference_short: SOSE
     conference: IEEE International Conference on Service-Oriented System Engineering (<strong>SOSE</strong>), Spring 2024.
