@@ -19,9 +19,9 @@ main:
     
   - title: "zkML Bootcamp"
     homePagePosition: NA
-    conference:  6-week educational program on Machine Learning with Zero-Knowledge Proofs, March 2024.
+    conference: 6-week educational program on <a href="https://dl.acm.org/doi/10.1145/3627703.3650088">Machine Learning with Zero-Knowledge Proofs (zkML)</a>, March 2024.
     pdf: https://opensea.io/assets/matic/0xdBf2138593aeC61d55d86E80b8ed86D7b9ba51F5/10976
-    page: https://dl.acm.org/doi/10.1145/3627703.3650088
+    page: https://encodeclub.notion.site/zkML-Bootcamp-Q1-2024-56797105136243a5b60d0cd509a13bf6
 
   - title: "Deutschlandstipendium"
     homePagePosition: 3
