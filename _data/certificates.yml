@@ -7,13 +7,13 @@ main:
 
   - title: "Data Science and Engineering Certificate"
     homePagePosition: 2
-    conference: Awarded to students who focus their Master's on Data Science and Engineering, January 2026.
+    conference: Awarded to students who structurally focus their Master's on Data Science and Engineering, January 2026.
     pdf: ./assets/img/certificates/data-science-and-engineering-certificate.pdf
     page: https://www.tu.berlin/en/dima/analytics/data-science-and-engineering-track
     
   - title: "Good scientific practice in doctoral studies"
-    homePagePosition: 3
-    conference: Crash course on good practices for PhD students, May 2024.
+    homePagePosition: NA
+    conference: Crash course on good practices for PhD students, December 2024.
     pdf: ./assets/img/certificates/scientific_practice_certificate.pdf
     page: https://programm.zewk.tu-berlin.de/en/events/018ef0a0-38d8-7146-aa9c-6fe1be2a368d?scopeFilter%5Bpublicly_visible%5D=true&scopeFilter%5Bhidden_in_lists%5D=false&scopeFilter%5Bended%5D=false
     
@@ -21,10 +21,10 @@ main:
     homePagePosition: NA
     conference:  6-week educational program on Machine Learning with Zero-Knowledge Proofs, March 2024.
     pdf: https://opensea.io/assets/matic/0xdBf2138593aeC61d55d86E80b8ed86D7b9ba51F5/10976
-    page: https://www.encode.club/zkml-bootcamp
+    page: https://dl.acm.org/doi/10.1145/3627703.3650088
 
   - title: "Deutschlandstipendium"
-    homePagePosition: NA
+    homePagePosition: 3
     conference: Scholarship for academic excellence and extra curricular commitment, 2023 - 2025.
     pdf: ./assets/files/dstip-certificates.pdf
     page: https://www.deutschlandstipendium.de/deutschlandstipendium/de/services/english/english_node.html
