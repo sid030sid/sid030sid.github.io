@@ -12,7 +12,7 @@ main:
     authors: Patrick Herbke, Wolf Rieder, <strong>Sid Lamichhane</strong>, Axel Küpper
     conference_short: ACM SAC
     conference: ACM Symposium On Applied Computing (<strong>SAC</strong>), Spring 2027.
-    #pdf:
+    pdf: https://arxiv.org/abs/2612.08920
     image: ./assets/img/teaser_sovereignSteps.jpg
     notes: Conference paper
   
