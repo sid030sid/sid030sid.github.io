@@ -7,8 +7,20 @@ main:
     #conference: Designed, Implemnted, and Evalauted a no-code preprocessing pipeline for text, tables, and images to increase model performance in task creators in Deceentralized Colllaborative (<strong>DISCO</strong>) the scalability and security of existing proof systems for private on-chain group membership attestation, as needed by the <a href="https://sid030sid.github.io/projects/#decentralized-governance">decentralized governance system</a> of the Automotive Solution Center for Simulation (<strong>ASCS</strong>), February 2026.
     #notes: Coding project
     #topics: ["data and ai", "software"]
-  - title: "ZKP-based Private Group Membership Attestation"
+  - title: "AI Agents in Inter- and Transdisciplinary (ITD) Collaboration"
     homePagePosition: 1
+    authors: <strong>Sid Lamichhane</strong>
+    conference_short: ETH Zürich
+    conference: 'Independent research following the <a href="https://csts.ethz.ch/teaching/summer-school/summer-school-2026.html">ETH Zürich Summer School on ITD Collaboration</a>: (i) authored the research proposal "Evaluating LLM-based Co-Production for Real-World ITD Projects," and (ii) implemented a multi-agent ITD collaboration system simulating real-world ITD project <a href="https://csts.ethz.ch/research/diamond.html">DIAMOND</a>, Summer 2026.'
+    code: https://github.com/sid030sid/agents-for-itd
+    page: https://github.com/sid030sid/agents-for-itd/blob/main/research-report-v1.pdf
+    image: ./assets/img/teaser_multiagent-collaboration.png
+    topics: ["data and ai", "research"]
+    notes: Research project
+    
+
+  - title: "ZKP-based Private Group Membership Attestation"
+    homePagePosition: 2
     authors: <strong>Sid Lamichhane</strong>
     conference_short: ASCS
     code: https://github.com/ASCS-eV/circom-ecdsa
@@ -39,7 +51,7 @@ main:
     topics: ["decentralized systems", "digital identity", "software"]
 
   - title: "Verifiable Credential Issuance and Verification Services"
-    homePagePosition: 2
+    homePagePosition: 3
     authors: <strong>Sid Lamichhane</strong>, Pablo Cosio Molleda
     conference_short: Trace4EU
     conference: As part of the <a href="https://trace4eu.eu/">Trace4EU</a> research project, I contributed to the implementation of bootstrapable services for the secure issuance and verification of Verifiable Credentials following <a href="https://openid.net/sg/openid4vc/">OID4VC protocols</a>, Winter 2024.
@@ -135,6 +147,7 @@ main:
     conference: Research project at the Embedded Systems Lab of École Polytechnique Fédérale de Lausanne (<strong>EPFL</strong>), focusing on the development of lightweight CNN-based architectures for real-time cough detection on edge devices that classify audio and inertial measurement unit signals with high accuracy under memory constraints (<16,000 parameters), Winter 2022.
     pdf: ./assets/files/report_edge_cough_detector.pdf
     notes: Research project
+    code: https://github.com/sid030sid/cough-classifier
     image: ./assets/img/teaser_edge_cough_detector.jpeg
     page:  https://www.epfl.ch/labs/esl/cough-e-using-edge-technology-to-track-coughs-discreetly/
     topics: ["data and ai", "data science"]
